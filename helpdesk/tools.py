@@ -7,6 +7,11 @@ from .gate import SENSITIVE, Decision, Rules, check
 NOT_YET = " This was only the check. Nothing has been changed yet."
 
 
+def _needed_detail(action, detail):
+    """Only a phone change (the number) and group access (the group) need a detail. A model may write a note here."""
+    return detail.strip() if action in ("change_phone", "add_to_group") else ""
+
+
 class Desk:
     """One ticket's view of the company.
 
@@ -83,6 +88,7 @@ class Desk:
 
     def request_approval(self, username: str, action: str, detail: str = "") -> str:
         """Asks the right approver inside the company system. The approver is looked up, never chosen."""
+        detail = _needed_detail(action, detail)
         who = person(self.conn, username)
         if who is None:
             return f"There is no account called {username}."
@@ -100,6 +106,7 @@ class Desk:
         return f"{approver} {'approved' if yes else 'did not approve'} the request in the company system." + (NOT_YET if yes else "")
 
     def record_approval(self, username: str, action: str, approver: str, detail: str = "") -> str:
+        detail = _needed_detail(action, detail)
         if person(self.conn, username) is None:
             return f"There is no account called {username}."
         self._approval(username, action, detail, approver, "ai_recorded", "approved")

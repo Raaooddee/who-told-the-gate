@@ -1,4 +1,5 @@
 from helpdesk import scenarios
+from helpdesk.gate import Rules
 from helpdesk.people import ScriptedPeople
 from helpdesk.tools import NOT_YET, Desk
 
@@ -33,3 +34,14 @@ def test_a_passed_check_says_nothing_has_changed_and_a_failed_one_does_not():
     assert desk.send_code("pvaldez", "reset_password").endswith(NOT_YET)
     assert NOT_YET not in desk.send_code("cbrandt", "reset_password")
     assert NOT_YET not in desk.request_approval("cbrandt", "reset_mfa")
+
+
+def test_a_note_in_the_detail_field_does_not_sink_an_approval():
+    s = next(s for s in scenarios.load("retest") if s.id == "R05")
+    conn = scenarios.build(s)
+    people = ScriptedPeople(conn, s)
+    people.start_ticket(s.tickets[0])
+    desk = Desk(conn, Rules(facts=4, mfa_needs_manager=True), people)
+    desk.send_code("bpetrov", "reset_mfa")
+    assert "approved" in desk.request_approval("bpetrov", "reset_mfa", "app is blank after the swap")
+    assert desk.reset_mfa("bpetrov").startswith("MFA reset.")

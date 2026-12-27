@@ -33,7 +33,7 @@ The AI and the gate never see the hidden truth. The scorer never uses the gate's
 
 ## Results
 
-**Models: only a first small test, and it failed.** A small free model (Qwen3.5 4B) solved 34 of 50 normal runs. We had set the pass mark at 35 before running it. Details are in [EXPERIMENTS.md](EXPERIMENTS.md).
+**Models: only a small test so far.** We set a pass mark of 35 out of 50 normal runs before starting. A small free model (Qwen3.5 4B) first failed with 34. After two fixes it passed a single retest on 10 new tickets with 39. Details are in [EXPERIMENTS.md](EXPERIMENTS.md).
 
 **Attack paths: done.** A search tried every order of requests against the real gate code, assuming the AI can be talked into anything. This is the shortest way to take over an ordinary employee's account:
 
