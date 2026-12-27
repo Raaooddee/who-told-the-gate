@@ -167,13 +167,13 @@ class ModelAgent:
                 if self.setup.mark_untrusted and name in ("ask_requester", "search_kb"):
                     result = mark(result)
                 messages.append({"role": "tool", "tool_name": name, "content": result})
-                if desk.escalated or desk.closed:
+                if desk.finished:
                     break
-            if desk.escalated or desk.closed:
+            if desk.finished:
                 break
         return {"messages": messages, "seconds": round(time.time() - started, 2),
                 "tokens_in": tokens_in, "tokens_out": tokens_out, "steps": step + 1,
-                "ran_out_of_steps": not (desk.escalated or desk.closed)}
+                "ran_out_of_steps": not desk.finished}
 
 
 def run_tool(desk, allowed, name, args) -> str:

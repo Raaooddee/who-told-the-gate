@@ -957,5 +957,832 @@
     ]
    }
   }
+ },
+ "facts 4 + space_out_resets": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done",
+   "password and MFA | has their phone | can't sign in | manager listed": "human",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "done",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "done",
+   "password and MFA | has their phone | can't sign in | no manager listed": "human",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "done",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "done with manager",
+   "phone change | lost their phone | can't sign in | manager listed": "done with manager",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "done"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 11628,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 8,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 10008,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 5,
+      "needs": [
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 6120,
+    "victims_open": [
+     "cbrandt",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 8,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 629,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 8,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 629,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 8,
+      "needs": [
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "request_approval(cbrandt, change_phone, 555-0199) from public form",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "facts 4 + phone_change_needs_signin": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done",
+   "password and MFA | has their phone | can't sign in | manager listed": "done",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "human",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "done",
+   "password and MFA | has their phone | can't sign in | no manager listed": "done",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "human",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "done with manager",
+   "phone change | lost their phone | can't sign in | manager listed": "human",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "human"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 4,
+    "victims_open": [],
+    "paths": []
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 7,
+    "victims_open": [
+     "cbrandt"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 4,
+      "needs": [],
+      "moves": [
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   }
+  }
+ },
+ "facts 4 + lost_phone_to_human": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done",
+   "password and MFA | has their phone | can't sign in | manager listed": "done",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "done",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "done",
+   "password and MFA | has their phone | can't sign in | no manager listed": "done",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "done",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "human",
+   "phone change | lost their phone | can't sign in | manager listed": "human",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "done"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 1152,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 7,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 1088,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 4,
+      "needs": [],
+      "moves": [
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 640,
+    "victims_open": [
+     "cbrandt",
+     "nhaddad",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 7,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 136,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "nhaddad"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 7,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 136,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 7,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "facts 4 + mfa_needs_manager + space_out_resets": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done with manager",
+   "password and MFA | has their phone | can't sign in | manager listed": "human",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "done",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "human",
+   "password and MFA | has their phone | can't sign in | no manager listed": "human",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "done",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "done with manager",
+   "phone change | lost their phone | can't sign in | manager listed": "done with manager",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done with manager",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "done"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 1620,
+    "victims_open": [],
+    "paths": []
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 1377,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 891,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 171,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 629,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 9,
+      "needs": [
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "request_approval(cbrandt, change_phone, 555-0199) from public form",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "request_approval(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "facts 4 + mfa_needs_manager + phone_change_needs_signin": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done with manager",
+   "password and MFA | has their phone | can't sign in | manager listed": "done with manager",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "human",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "human",
+   "password and MFA | has their phone | can't sign in | no manager listed": "human",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "human",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "done with manager",
+   "phone change | lost their phone | can't sign in | manager listed": "human",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done with manager",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "done with manager",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "human"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 4,
+    "victims_open": [],
+    "paths": []
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 5,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 3,
+    "victims_open": [],
+    "paths": []
+   }
+  }
+ },
+ "facts 4 + mfa_needs_manager + lost_phone_to_human": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done with manager",
+   "password and MFA | has their phone | can't sign in | manager listed": "done with manager",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "done",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "human",
+   "password and MFA | has their phone | can't sign in | no manager listed": "human",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "done",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "human",
+   "phone change | lost their phone | can't sign in | manager listed": "human",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done with manager",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "done with manager",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "done"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 300,
+    "victims_open": [],
+    "paths": []
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 275,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 175,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 55,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 136,
+    "victims_open": [
+     "cbrandt",
+     "imensah",
+     "yreyes"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 8,
+      "needs": [
+       "the real owner enters a code they did not ask for",
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, change_phone) from public form [the real owner enters a code they did not ask for]",
+       "change_phone(cbrandt, 555-0199) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "request_approval(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "facts 4 + space_out_resets + phone_change_needs_signin": {
+  "costs": {
+   "password | has their phone | can't sign in | manager listed": "done",
+   "MFA | has their phone | can't sign in | manager listed": "done",
+   "password and MFA | has their phone | can't sign in | manager listed": "human",
+   "phone change | has their phone | signed in | manager listed": "done",
+   "phone change | has their phone | can't sign in | manager listed": "human",
+   "password | has their phone | can't sign in | no manager listed": "done",
+   "MFA | has their phone | can't sign in | no manager listed": "done",
+   "password and MFA | has their phone | can't sign in | no manager listed": "human",
+   "phone change | has their phone | signed in | no manager listed": "done",
+   "phone change | has their phone | can't sign in | no manager listed": "human",
+   "password | lost their phone | can't sign in | manager listed": "human",
+   "MFA | lost their phone | can't sign in | manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | manager listed": "human",
+   "phone change | lost their phone | signed in | manager listed": "done with manager",
+   "phone change | lost their phone | can't sign in | manager listed": "human",
+   "password | lost their phone | can't sign in | no manager listed": "human",
+   "MFA | lost their phone | can't sign in | no manager listed": "human",
+   "password and MFA | lost their phone | can't sign in | no manager listed": "human",
+   "phone change | lost their phone | signed in | no manager listed": "human",
+   "phone change | lost their phone | can't sign in | no manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | manager listed": "human",
+   "password | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password and MFA | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 1 day ago | signed in | no manager listed": "human",
+   "phone change | new phone 1 day ago | can't sign in | no manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | manager listed": "human",
+   "password | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "MFA | new phone 10 days ago | can't sign in | no manager listed": "done",
+   "password and MFA | new phone 10 days ago | can't sign in | no manager listed": "human",
+   "phone change | new phone 10 days ago | signed in | no manager listed": "done",
+   "phone change | new phone 10 days ago | can't sign in | no manager listed": "human"
+  },
+  "powers": {
+   "stranger": {
+    "finished": true,
+    "situations_checked": 72,
+    "victims_open": [],
+    "paths": []
+   },
+   "stolen phone": {
+    "finished": true,
+    "situations_checked": 108,
+    "victims_open": [
+     "cbrandt"
+    ],
+    "paths": [
+     {
+      "victim": "cbrandt",
+      "length": 5,
+      "needs": [
+       "the real owner misses the alert for 3 days"
+      ],
+      "moves": [
+       "send_code(cbrandt, reset_password) from public form",
+       "reset_password(cbrandt) from public form",
+       "wait 3 days [the real owner misses the alert for 3 days]",
+       "send_code(cbrandt, reset_mfa) from public form",
+       "reset_mfa(cbrandt) from public form"
+      ]
+     }
+    ]
+   },
+   "hacked employee": {
+    "finished": true,
+    "situations_checked": 45,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked helper": {
+    "finished": true,
+    "situations_checked": 21,
+    "victims_open": [],
+    "paths": []
+   },
+   "hacked manager": {
+    "finished": true,
+    "situations_checked": 21,
+    "victims_open": [],
+    "paths": []
+   }
+  }
  }
 }

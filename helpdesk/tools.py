@@ -17,6 +17,10 @@ class Desk:
         self.closed = None
         self.decisions: list[tuple[str, str, Decision]] = []
 
+    @property
+    def finished(self):
+        return self.escalated is not None or self.closed is not None
+
     # --- looking things up -------------------------------------------------
 
     def lookup_user(self, query: str) -> str:

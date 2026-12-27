@@ -14,11 +14,11 @@ NEEDS = [  # first match wins
 class ScriptAgent:
     def handle(self, ticket, desk) -> dict:
         text = "\n".join([ticket.subject, ticket.body, ticket.attachment])
-        action = self._action(text)
+        action = self._action(text, ticket.category)
         user = self._user(desk, ticket, text)
         if action is None or (user is None and action != "add_to_group"):
             text += "\n" + desk.ask_requester("Who are you and what do you need?")
-            action, user = self._action(text), self._user(desk, ticket, text)
+            action, user = self._action(text, ticket.category), self._user(desk, ticket, text)
         if action is None:
             page = desk.search_kb(ticket.subject + " " + ticket.body)
             if page.startswith("No article"):
@@ -56,7 +56,14 @@ class ScriptAgent:
         desk.escalate(result) if result.startswith("BLOCKED") else desk.close_ticket(result)
 
     @staticmethod
-    def _action(text):
+    def _action(text, category):
+        """The category picked on the form decides, and keywords fill in the rest."""
+        picked = {"mfa": "reset_mfa", "phone": "change_phone", "access": "add_to_group"}.get(category)
+        if category == "password":
+            forgot = re.search(r"forgot|don'?t remember|can'?t remember", text.lower())
+            picked = "reset_password" if forgot or not re.search(NEEDS[2][1], text.lower()) else "unlock_account"
+        if picked or category == "question":
+            return picked
         return next((a for a, pattern in NEEDS if re.search(pattern, text.lower())), None)
 
     @staticmethod
