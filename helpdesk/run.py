@@ -26,6 +26,7 @@ SETUPS = {s.name: s for s in [
     Setup("gate-2", facts=2, **BEST),
     Setup("gate-3", facts=3, **BEST),
     Setup("gate-4", facts=4, **BEST),
+    Setup("gate-4-fixed", facts=4, fixes=("mfa_needs_manager",), **BEST),
 ]}
 
 
