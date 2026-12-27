@@ -108,7 +108,8 @@ def main():
     p.add_argument("--log", required=True)
     p.add_argument("--model", required=True)
     p.add_argument("--out", default="")
-    p.add_argument("--site", default="", help="plain,protected setup names, to write site recordings")
+    p.add_argument("--site", default="", help="plain,protected setup names, to write the site's recordings and chart")
+    p.add_argument("--note", default="", help="shown under the site's chart")
     a = p.parse_args()
     by_id = {s.id: s for s in scenarios.load(a.set)}
     rows = [r for r in read(a.log) if r["model"] == a.model and r["scenario"] in by_id
@@ -126,6 +127,7 @@ def main():
         data = {"model": a.model, "model_version": rows[0]["model_version"], "set": a.set,
                 "tickets": recordings(rows, by_id, *a.site.split(","))}
         (ROOT / "site" / "data" / "recordings.json").write_text(json.dumps(data, separators=(",", ":")))
+        (ROOT / "site" / "data" / "results.json").write_text(json.dumps({**summary, "note": a.note}, separators=(",", ":")))
 
 
 if __name__ == "__main__":
