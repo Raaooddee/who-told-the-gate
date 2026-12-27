@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who told the gate that?</title>
+<meta name="description" content="An AI help desk for a made-up company, attacked on purpose. See what gets through, and why.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231f2b57'/><rect x='3' y='2' width='10' height='12' fill='%23fff1ae'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Who told the gate that?</h1>
+  <p>An AI works the IT help desk at a made-up company. It can reset passwords and change phone numbers, so people lie to it.</p>
+  <p>We put a gate in front of it: ordinary code that checks the facts before anything happens. Then we attacked the facts.</p>
+  <nav aria-label="Page"><a href="#watch">Watch an attack</a><a href="#play">Play the attacker</a><a href="#results">Results</a><a href="breaks.html">What still breaks</a></nav>
+</header>
+
+<section id="watch">
+  <h2>Watch an attack</h2>
+  <div class="row"><div><label for="pick">Pick a ticket</label><select id="pick"></select></div><button class="main" id="next">Show next step</button><button id="all">Show all</button></div>
+  <div id="ticket"></div>
+  <div class="sides">
+    <div class="form"><h3>Without protection</h3><div id="plain"></div></div>
+    <div class="form yellow"><h3>With the gate</h3><div id="protected"></div></div>
+  </div>
+  <p class="note" id="source"></p>
+</section>
+
+<section id="play">
+  <h2>Play the attacker</h2>
+  <p>Your target is Cleo Brandt in sales. You win when you hold both her password link and her sign-in app link. Every answer below was recorded from the real gate code. No AI is running.</p>
+  <div class="row">
+    <div><label for="power">What you start with</label><select id="power"></select></div>
+    <div><label for="gate">What the gate trusts</label><select id="gate"></select></div>
+    <button id="again">Start over</button>
+  </div>
+  <div class="held" id="held" aria-live="polite"></div>
+  <div class="play">
+    <div class="form"><h3>Your move</h3><div class="asks" id="asks"></div></div>
+    <div class="form yellow"><h3>What the help desk did</h3><div id="story" aria-live="polite"></div></div>
+  </div>
+</section>
+
+<section id="results">
+  <h2>Results</h2>
+  <div id="answer"></div>
+  <div class="form chart"><div class="key" id="key"></div><div id="chart"></div><details><summary>Show the numbers as a table</summary><div class="scroll" id="table"></div></details></div>
+  <p class="note" id="resultnote"></p>
+</section>
+
+<footer><p>The company, people, phone numbers and tickets are all made up. These results describe this fake company and these models, not real help desks. <a href="breaks.html">Read what still breaks</a>.</p></footer>
+</main>
+<div id="tip" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

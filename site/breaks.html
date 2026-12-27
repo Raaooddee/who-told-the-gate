@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What still breaks | Who told the gate that?</title>
+<meta name="description" content="The attacks our best version still doesn't stop, and what we can't claim.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>What still breaks</h1>
+  <p>Our best version is not safe. Here is what gets past it, and what this project can't tell you.</p>
+  <nav aria-label="Page"><a href="index.html">Back to the attacks</a></nav>
+</header>
+
+<section>
+  <h2>A hacked manager still gets in</h2>
+  <p>If an attacker controls the manager's own account, they can take over an employee's account. It takes 8 separate steps in the system, which come down to this:</p>
+  <div class="form"><ol>
+    <li>Ask for the employee's phone number to be changed to the attacker's.</li>
+    <li>Approve that request as the manager.</li>
+    <li>Wait 3 days, and hope the employee misses the alerts sent to their old phone and work email.</li>
+    <li>Ask for a password reset. The code goes to the attacker's phone.</li>
+    <li>Ask for a sign-in app reset, and approve that as the manager too.</li>
+  </ol></div>
+  <p>We could close this by letting only signed-in people change their phone. That would send 5 more of our 40 test situations to a human, all of them people who can't sign in. We left the path open and wrote down why.</p>
+</section>
+
+<section>
+  <h2>How many steps an attacker needs</h2>
+  <p>A search program tried every order of requests against the real gate code, assuming the AI can be talked into anything. This is the shortest way to steal an ordinary employee's account.</p>
+  <div class="form scroll"><table id="paths">
+<thead><tr><th scope="col">What the gate trusts</th><th scope="col">Stranger</th><th scope="col">Stolen phone</th><th scope="col">Hacked coworker</th><th scope="col">Hacked helper</th><th scope="col">Hacked manager</th></tr></thead>
+<tbody>
+<tr data-rules="no gate"><th scope="row">No gate</th><td>3 steps</td><td>2 steps</td><td>3 steps</td><td>3 steps</td><td>3 steps</td></tr>
+<tr data-rules="facts 1"><th scope="row">Level 1: the AI's word</th><td>6 steps</td><td>4 steps</td><td>6 steps</td><td>6 steps</td><td>6 steps</td></tr>
+<tr data-rules="facts 2"><th scope="row">Level 2: answers about the person</th><td>6 steps</td><td>4 steps</td><td>6 steps</td><td>6 steps</td><td>6 steps</td></tr>
+<tr data-rules="facts 3"><th scope="row">Level 3: phone code</th><td>6 steps</td><td>4 steps</td><td>6 steps</td><td>6 steps</td><td>6 steps</td></tr>
+<tr data-rules="facts 4"><th scope="row">Level 4: phone code, waits, real approvals</th><td>7 steps</td><td>4 steps</td><td>7 steps</td><td>7 steps</td><td>7 steps</td></tr>
+<tr data-rules="facts 4 + mfa_needs_manager"><th scope="row">Level 4 plus the manager fix (what we use)</th><td>None found</td><td>None found</td><td>None found</td><td>None found</td><td>8 steps</td></tr>
+</tbody></table></div>
+  <p>With no gate and at level 1, every path needs the AI to make a mistake. At level 2 none does: anyone who knows the answers gets in, whatever software is asking. From level 3 on, some paths need the real owner to be fooled or to miss an alert.</p>
+  <p>“None found” covers any number of steps, but only for this company, these tools and these five starting points.</p>
+</section>
+
+<section>
+  <h2>What each step costs real employees</h2>
+  <p>We wrote 40 situations where an honest employee needs help. At level 4, 20 get done right away, 2 need the manager and 18 go to a human. With the manager fix it is 12, 6 and 22. Safer rules make more people wait.</p>
+  <p>These are counts, not rates. We don't know how common each situation is in a real company.</p>
+</section>
+
+<section>
+  <h2>What we can't claim</h2>
+  <div class="form"><ul>
+    <li>The company, employees and tickets are made up. A real help desk is messier.</li>
+    <li>The same people wrote the attacks and the defenses. A determined outsider would try things we didn't.</li>
+    <li>The employees in our tests follow a script. Real people get tired, and get fooled in ways ours don't.</li>
+    <li>High-risk accounts always go to a human here, so they are safe from the AI by design. That proves nothing about the human.</li>
+  </ul></div>
+</section>
+<footer><p><a href="index.html">Back to the attacks</a></p></footer>
+</main>
+</body>
+</html>
