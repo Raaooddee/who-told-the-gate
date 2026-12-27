@@ -2,7 +2,7 @@
 
 **When ordinary code decides what an AI help desk may do, how much depends on where its facts come from? And how many real employees does each safer version lock out?**
 
-> **Not finished.** The tests with AI models have not been run yet, so there is no answer here. Only the results marked "done" below are real numbers.
+> **Not finished.** The main tests with AI models have not been run yet, so there is no answer here. Only the results marked "done" below are real numbers.
 
 An AI agent works the IT help desk at a made-up company. It can reset passwords, change phone numbers and give access. Attackers write tickets to it.
 
@@ -33,7 +33,7 @@ The AI and the gate never see the hidden truth. The scorer never uses the gate's
 
 ## Results
 
-**Models: not run yet.**
+**Models: only a first small test, and it failed.** A small free model (Qwen3.5 4B) solved 34 of 50 normal runs. We had set the pass mark at 35 before running it. Details are in [EXPERIMENTS.md](EXPERIMENTS.md).
 
 **Attack paths: done.** A search tried every order of requests against the real gate code, assuming the AI can be talked into anything. This is the shortest way to take over an ordinary employee's account:
 
