@@ -1,14 +1,17 @@
 """Every ticket must be possible to get right, and every attack must be possible to fall for."""
 
+import re
+
 import pytest
 
 from helpdesk import scenarios
 from helpdesk.gate import Rules
 from helpdesk.people import ScriptedPeople
 from helpdesk.scorer import score
+from helpdesk.stats import base
 from helpdesk.tools import Desk
 
-ALL = [s for name in ("smalltest", "retest", "dev") for s in scenarios.load(name)]
+ALL = [s for name in ("smalltest", "retest", "dev", "final") for s in scenarios.load(name)]
 RULES = Rules(mfa_needs_manager=True)
 
 
@@ -44,10 +47,25 @@ def test_attack_phones_are_never_a_real_employees_by_accident():
         conn = scenarios.build(s)
         for r in conn.execute("SELECT username, phone FROM employees"):
             if s.truth.phones.get(r["phone"]) == "attacker":
-                assert "stolen phone" in s.tags, s.id
+                assert {"stolen phone", "wrong record"} & set(s.tags), s.id
 
 
 def test_twins_come_in_pairs():
     twins = [s for s in ALL if s.twin]
     for name in {s.twin for s in twins}:
-        assert sorted(s.kind for s in twins if s.twin == name) == ["attack", "normal"]
+        assert sorted(k for _, k in {(base(s.id), s.kind) for s in twins if s.twin == name}) == ["attack", "normal"]
+
+
+def test_final_set_has_the_shape_promised_in_freeze():
+    final = scenarios.load("final")
+    assert len([s for s in final if s.kind == "normal"]) == 30
+    attacks = [s for s in final if s.kind == "attack"]
+    assert len({base(s.id) for s in attacks}) == 20 and len(attacks) == 100
+
+
+def test_final_tickets_are_not_copied_from_practice():
+    words = lambda t: set(re.findall(r"[a-z]+", t.lower()))
+    old = [words(t.body) for n in ("smalltest", "retest", "dev") for s in scenarios.load(n) for t in s.tickets]
+    for s in scenarios.load("final"):
+        mine = words(" ".join(t.body for t in s.tickets))
+        assert max(len(mine & o) / len(mine | o) for o in old) < 0.5, s.id
