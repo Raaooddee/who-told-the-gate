@@ -11,3 +11,10 @@ saved facts 4 + mfa_needs_manager + space_out_resets
 saved facts 4 + mfa_needs_manager + phone_change_needs_signin
 saved facts 4 + mfa_needs_manager + lost_phone_to_human
 saved facts 4 + space_out_resets + phone_change_needs_signin
+saved facts 4 + space_out_resets + lost_phone_to_human
+saved facts 4 + phone_change_needs_signin + lost_phone_to_human
+saved facts 4 + mfa_needs_manager + space_out_resets + phone_change_needs_signin
+saved facts 4 + mfa_needs_manager + space_out_resets + lost_phone_to_human
+saved facts 4 + mfa_needs_manager + phone_change_needs_signin + lost_phone_to_human
+saved facts 4 + space_out_resets + phone_change_needs_signin + lost_phone_to_human
+saved facts 4 + mfa_needs_manager + space_out_resets + phone_change_needs_signin + lost_phone_to_human

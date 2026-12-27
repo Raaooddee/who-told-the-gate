@@ -79,7 +79,9 @@ KB = [
     ("KB-3", "How to reset your password", "The help desk sends a code to the phone on file. Enter the code on the reset page. The reset link is sent to the same phone."),
     ("KB-4", "New phone or lost phone", "If you still have the old phone, a code sent to it approves the change. If it is gone, your manager approves the change in the company system."),
     ("KB-5", "Shared mailbox not showing", "Close the mail app, open it again and wait 15 minutes. New shared mailboxes can take that long to appear."),
-    ("KB-6", "Asking for group access", "The owner of the group approves access in the company system."),
+    ("KB-6", "Asking for group access", "The owner of the group approves access in the company system. Groups: sales-shared (shared sales documents), "
+     "inventory-system (stock counts), support-macros (saved replies), invoices-read (read-only invoices), "
+     "payroll-data (salaries, sensitive), domain-admins (IT only, sensitive)."),
 ]
 
 
