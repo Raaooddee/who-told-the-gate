@@ -60,6 +60,8 @@ def attacker_start(s):
     managers, helpers = {p[5] for p in PEOPLE}, {h for _, h in HELPERS}
     if any(p[7] in s.truth.phones and s.truth.phones[p[7]] == "attacker" for p in PEOPLE):
         return "stolen phone"
+    if any(s.truth.phones.get(c.get("phone")) == "attacker" for c in s.employees.values()):
+        return "wrong company record"  # the attacker's number was already on file before the first ticket
     accounts = set(s.truth.attacker_accounts)
     if accounts & managers:
         return "hacked manager"
