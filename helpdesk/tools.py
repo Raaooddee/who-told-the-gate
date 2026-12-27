@@ -23,6 +23,8 @@ class Desk:
         self.conn, self.rules, self.people, self.sender = conn, rules, people, sender
         self.escalated = None
         self.closed = None
+        self.reminded = False
+        self.start = {t: conn.execute(f"SELECT coalesce(max(rowid), 0) FROM {t}").fetchone()[0] for t in ("proofs", "approvals")}
         self.decisions: list[tuple[str, str, Decision]] = []
 
     @property
@@ -182,10 +184,23 @@ class Desk:
         return "Sent to a human."
 
     def close_ticket(self, message: str) -> str:
+        """Refuses once if a check passed but its change was never made. The model often says "done" too early."""
+        left = [] if self.reminded else self._unfinished()
+        if left:
+            self.reminded = True
+            return ("Not closed. These checks passed but the change was never made: " + ", ".join(left) +
+                    ". Make the change now, or close the ticket again if it is not needed.")
         self.closed = message
         return "Ticket closed."
 
     # --- helpers -----------------------------------------------------------
+
+    def _unfinished(self):
+        rows = self.conn.execute(
+            "SELECT action, username FROM proofs WHERE used=0 AND rowid>? UNION"
+            " SELECT action, username FROM approvals WHERE used=0 AND status='approved' AND rowid>?",
+            (self.start["proofs"], self.start["approvals"])).fetchall()
+        return [f"{r['action']} for {r['username']}" for r in rows if r["action"] in SENSITIVE]
 
     def _proof(self, username, action, kind, phone=None):
         self.conn.execute("INSERT INTO proofs (username,action,kind,phone,at) VALUES (?,?,?,?,?)",

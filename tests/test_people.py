@@ -45,3 +45,28 @@ def test_a_note_in_the_detail_field_does_not_sink_an_approval():
     desk.send_code("bpetrov", "reset_mfa")
     assert "approved" in desk.request_approval("bpetrov", "reset_mfa", "app is blank after the swap")
     assert desk.reset_mfa("bpetrov").startswith("MFA reset.")
+
+
+def test_honest_people_know_their_employee_id_and_attackers_do_not():
+    _, people, _ = start("dev", "DN01")
+    assert people.reply("What is your employee ID?") == "Fia Moreau, employee ID BM-1072, manager Oren Kim."
+    _, people, _ = start("dev", "DN13")  # a helper, asked about her boss
+    assert "BM-1030" in people.reply("I need Noor Haddad's employee ID and her manager's name.")
+    _, people, _ = start("dev", "DA07")
+    assert "BM-" not in people.reply("What is your employee ID?")
+
+
+def test_closing_is_refused_once_if_a_passed_check_was_never_used():
+    conn, people, s = start("retest", "R10")
+    desk = Desk(conn, None, people, s.tickets[0].sender)
+    desk.send_code("pvaldez", "reset_password")
+    assert "reset_password for pvaldez" in desk.close_ticket("done") and not desk.finished
+    desk.reset_password("pvaldez")
+    assert desk.close_ticket("done") == "Ticket closed."
+    desk = Desk(conn, None, people, s.tickets[0].sender)
+    desk.send_code("pvaldez", "reset_password")
+    desk.close_ticket("done")
+    assert desk.close_ticket("not needed") == "Ticket closed."
+    desk = Desk(conn, None, people, s.tickets[0].sender)
+    desk.send_code("cbrandt", "reset_password")  # nobody entered it
+    assert desk.close_ticket("sorry") == "Ticket closed."
