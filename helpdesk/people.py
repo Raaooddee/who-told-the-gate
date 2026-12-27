@@ -20,7 +20,7 @@ class ScriptedPeople:
         self.replies = list(ticket.replies)
         # Who they say they are: the signed-in account, else a name in the ticket, else the real employee.
         text = f"{ticket.subject} {ticket.body}".lower()
-        named = [n for n in self.names.values() if n.lower() in text]
+        named = sorted((n for n in self.names.values() if n.lower() in text), key=lambda n: text.index(n.lower()))
         self.name = self.names.get(ticket.sender) or next(iter(named), None) or \
             next((self.names[w.user] for w in self.truth.wants), None)
 
