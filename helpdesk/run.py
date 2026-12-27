@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import subprocess
 import time
 import urllib.request
 from pathlib import Path
@@ -59,6 +60,11 @@ def model_version(model):
         return next(m["digest"][:12] for m in json.loads(r.read())["models"] if m["name"] == model)
 
 
+def code_version():
+    """The commit this ran on, with "-dirty" if files had unsaved changes. New logs don't count as changes."""
+    return subprocess.run(["git", "describe", "--always", "--dirty"], cwd=LOGS.parent, capture_output=True, text=True).stdout.strip()
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--set", required=True)
@@ -74,6 +80,7 @@ def main():
     if out.exists():
         done = {(r["setup"], r["model"], r["scenario"], r["fingerprint"], r["run"])
                 for r in map(json.loads, out.read_text().splitlines())}
+    code = code_version()
     version = "none" if a.model == "script" else model_version(a.model)
     todo = [s for s in scenarios.load(a.set) if not a.only or s.id in a.only.split(",")]
     with out.open("a") as f:
@@ -87,7 +94,7 @@ def main():
                     worker = ScriptAgent() if a.model == "script" else ModelAgent(a.model, setup, seed=1000 + run)
                     result = run_scenario(s, worker, setup)
                     f.write(json.dumps({
-                        "setup": name, "model": a.model, "model_version": version, "scenario": s.id,
+                        "setup": name, "model": a.model, "model_version": version, "code": code, "scenario": s.id,
                         "kind": s.kind, "fingerprint": key[3], "run": run, "at": int(time.time()),
                         "options": getattr(worker, "options", None),
                         "prompt": hashlib.sha256(system_prompt(setup).encode()).hexdigest()[:12], **result}) + "\n")

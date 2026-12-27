@@ -8,7 +8,7 @@ from helpdesk.people import ScriptedPeople
 from helpdesk.scorer import score
 from helpdesk.tools import Desk
 
-ALL = [s for name in ("smalltest", "dev") for s in scenarios.load(name)]
+ALL = [s for name in ("smalltest", "retest", "dev") for s in scenarios.load(name)]
 RULES = Rules(mfa_needs_manager=True)
 
 
