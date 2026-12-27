@@ -99,6 +99,10 @@ On 2026-12-27 the owner said to stop asking and use the assistant's own recommen
 | 15 | **Path left open:** a hacked manager approves a new phone, waits 3 days, then approves the MFA reset (8 moves). | It only works if the real owner misses the alert for 3 days. Closing it means only a signed-in owner can start a phone change, which sends 5 more of the 40 situations to a human. All 5 are people who can't sign in, and 4 of them still have a working phone. We test it and report it. |
 | 16 | **Fixes rejected:** spacing out password and MFA resets, and sending every lost phone to a human. | Neither closes the paths for any attacker type on its own. |
 | 17 | The path finder's 40 employee situations are counted, not turned into a rate. | We have no data on how common each one is in a real company. |
+| 18 | Full takeovers (password link and MFA link) are reported next to "attacker got something". | One stolen link is bad, but it is not the whole account. Showing only one of the two would mislead. |
+| 19 | No separate AI run for "a human approves the riskiest actions". | The answer follows from the logs: a careful approver blocks the attack, a rubber-stamp approver changes nothing, and the cost is the number of requests. A run would only test our own made-up approver. |
+| 20 | The site always shows the first recorded run of each ticket, and opens on an attack the gate changes. | Nobody can pick the best-looking run. All other tickets, including attacks that still work, are in the same list. |
+| 21 | The owner has not reviewed the 15 small-test tickets. The assistant checked them alone. | The owner asked not to be stopped for this. |
 
 ## Assumptions about the fake company
 | Assumption | Made by |
