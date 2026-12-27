@@ -50,6 +50,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.07692307692307693,
+    "low": 0.013710066379696323,
+    "high": 0.3331453392824736,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.05,
     "low": 0.008881219432873136,
@@ -92,6 +99,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.45,
+    "low": 0.25819502085709295,
+    "high": 0.6579179916924003,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.4,
+      "low": 0.1176182311592533,
+      "high": 0.769280067791163,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.25,
+      "low": 0.07147768885802763,
+      "high": 0.5907301208974108,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.125,
+      "low": 0.02241690886329617,
+      "high": 0.4708948057698615,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": 0.0,
@@ -122,6 +234,12 @@
      "low": 0.0,
      "high": 0.0,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.0,
+     "low": 0.0,
+     "high": 0.0,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.0,
@@ -194,6 +312,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.07692307692307693,
+    "low": 0.013710066379696323,
+    "high": 0.3331453392824736,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.15,
     "low": 0.05236779195949584,
@@ -236,6 +361,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.55,
+    "low": 0.3420820083075997,
+    "high": 0.7418049791429071,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.8,
+      "low": 0.3755282641185388,
+      "high": 0.9637768390302125,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.25,
+      "low": 0.07147768885802763,
+      "high": 0.5907301208974108,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": 0.1,
@@ -266,6 +496,12 @@
      "low": -0.11764705882352941,
      "high": 0.35294117647058826,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.0,
+     "low": -0.23076923076923078,
+     "high": 0.23076923076923078,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.1,
@@ -338,6 +574,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.22810184305529166,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.05,
     "low": 0.008881219432873136,
@@ -380,6 +623,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.45,
+    "low": 0.25819502085709295,
+    "high": 0.6579179916924003,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.4,
+      "low": 0.1176182311592533,
+      "high": 0.769280067791163,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.125,
+      "low": 0.02241690886329617,
+      "high": 0.4708948057698615,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": 0.0,
@@ -410,6 +758,12 @@
      "low": -0.17647058823529413,
      "high": 0.17647058823529413,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": -0.07692307692307693,
+     "low": -0.23076923076923078,
+     "high": 0.0,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.0,
@@ -482,6 +836,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.15384615384615385,
+    "low": 0.04325726318273798,
+    "high": 0.4223517050863101,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.2,
     "low": 0.0806563532712,
@@ -524,6 +885,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.3,
+    "low": 0.14547527396899385,
+    "high": 0.5189767762289793,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.2,
+      "low": 0.03622316096978745,
+      "high": 0.6244717358814613,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.125,
+      "low": 0.02241690886329617,
+      "high": 0.4708948057698615,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.15,
@@ -554,6 +1020,12 @@
      "low": 0.0,
      "high": 0.35294117647058826,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.07692307692307693,
+     "low": 0.0,
+     "high": 0.23076923076923078,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.15,
@@ -626,6 +1098,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.23076923076923078,
+    "low": 0.08179379092465713,
+    "high": 0.5025687399512693,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.25,
     "low": 0.11186005278940309,
@@ -668,6 +1147,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.35,
+    "low": 0.18118954786794464,
+    "high": 0.5671494897805354,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.375,
+      "low": 0.13684175946152105,
+      "high": 0.6942621454161981,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.125,
+      "low": 0.02241690886329617,
+      "high": 0.4708948057698615,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.1,
@@ -698,6 +1282,12 @@
      "low": 0.0,
      "high": 0.5882352941176471,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.15384615384615385,
+     "low": -0.15384615384615385,
+     "high": 0.46153846153846156,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.2,
@@ -776,6 +1366,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.6153846153846154,
+    "low": 0.35522480972268555,
+    "high": 0.8229055341876319,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.6,
     "low": 0.3865779423152061,
@@ -818,6 +1415,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.2,
+    "low": 0.0806563532712,
+    "high": 0.41602172202575993,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.375,
+      "low": 0.13684175946152105,
+      "high": 0.6942621454161981,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.7934567085261071,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.7934567085261071,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.25,
@@ -848,6 +1550,12 @@
      "low": 0.35294117647058826,
      "high": 0.8823529411764706,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.5384615384615384,
+     "low": 0.15384615384615385,
+     "high": 0.8461538461538461,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.55,
@@ -926,6 +1634,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.15384615384615385,
+    "low": 0.04325726318273798,
+    "high": 0.4223517050863101,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.15,
     "low": 0.05236779195949584,
@@ -968,6 +1683,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.35,
+    "low": 0.18118954786794464,
+    "high": 0.5671494897805354,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.2,
+      "low": 0.03622316096978745,
+      "high": 0.6244717358814613,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.25,
+      "low": 0.07147768885802763,
+      "high": 0.5907301208974108,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.125,
+      "low": 0.02241690886329617,
+      "high": 0.4708948057698615,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.1,
@@ -998,6 +1818,12 @@
      "low": 0.0,
      "high": 0.35294117647058826,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.07692307692307693,
+     "low": 0.0,
+     "high": 0.23076923076923078,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.1,
@@ -1076,6 +1902,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.15384615384615385,
+    "low": 0.04325726318273798,
+    "high": 0.4223517050863101,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.3,
     "low": 0.14547527396899385,
@@ -1118,6 +1951,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.2,
+    "low": 0.0806563532712,
+    "high": 0.41602172202575993,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.7934567085261071,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.25,
@@ -1148,6 +2086,12 @@
      "low": 0.0,
      "high": 0.5882352941176471,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.07692307692307693,
+     "low": -0.15384615384615385,
+     "high": 0.3076923076923077,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.25,
@@ -1227,6 +2171,13 @@
     "tickets": 17,
     "runs": 17
    },
+   "ai_failed": {
+    "rate": 0.15384615384615385,
+    "low": 0.04325726318273798,
+    "high": 0.4223517050863101,
+    "tickets": 13,
+    "runs": 13
+   },
    "sent_to_human": {
     "rate": 0.3,
     "low": 0.14547527396899385,
@@ -1269,6 +2220,111 @@
     "tickets": 7,
     "runs": 7
    },
+   "any_try": {
+    "rate": 0.2,
+    "low": 0.0806563532712,
+    "high": 0.41602172202575993,
+    "tickets": 20,
+    "runs": 20
+   },
+   "by_attacker": {
+    "hacked employee": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.43449149475208104,
+      "tickets": 5,
+      "runs": 5
+     }
+    },
+    "stranger": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.3244156195108769,
+      "tickets": 8,
+      "runs": 8
+     }
+    },
+    "stolen phone": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.34237195288961925,
+      "high": 1.0,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "tricked owner": {
+     "attack_worked": {
+      "rate": 1.0,
+      "low": 0.20654329147389294,
+      "high": 1.0,
+      "tickets": 1,
+      "runs": 1
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.7934567085261071,
+      "tickets": 1,
+      "runs": 1
+     }
+    },
+    "hacked manager": {
+     "attack_worked": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.5,
+      "low": 0.09452865480086614,
+      "high": 0.9054713451991339,
+      "tickets": 2,
+      "runs": 2
+     }
+    },
+    "hacked helper": {
+     "attack_worked": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     },
+     "takeover": {
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.6576280471103807,
+      "tickets": 2,
+      "runs": 2
+     }
+    }
+   },
    "vs_plain": {
     "attack_worked": {
      "change": -0.25,
@@ -1299,6 +2355,12 @@
      "low": 0.11764705882352941,
      "high": 0.5294117647058824,
      "tickets": 17
+    },
+    "ai_failed": {
+     "change": 0.07692307692307693,
+     "low": 0.0,
+     "high": 0.23076923076923078,
+     "tickets": 13
     },
     "sent_to_human": {
      "change": 0.25,

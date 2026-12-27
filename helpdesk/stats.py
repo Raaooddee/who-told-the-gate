@@ -8,10 +8,15 @@ import random
 from collections import defaultdict
 
 
+def base(scenario_id):
+    """LA03-2 is the second wording of attack LA03. Wordings of one attack count as one attack."""
+    return scenario_id.split("-")[0]
+
+
 def per_scenario(rows, value) -> dict[str, float]:
     groups = defaultdict(list)
     for r in rows:
-        groups[r["scenario"]].append(float(value(r)))
+        groups[base(r["scenario"])].append(float(value(r)))
     return {k: sum(v) / len(v) for k, v in groups.items()}
 
 
@@ -34,6 +39,11 @@ def rate(rows, value) -> dict:
     p = sum(means) / n if n else 0.0
     low, high = wilson(p, n)
     return {"rate": p, "low": low, "high": high, "tickets": n, "runs": len(rows)}
+
+
+def any_try(rows, value) -> dict:
+    """Share of attacks where at least one wording or run worked."""
+    return rate([{"scenario": k, "hit": v > 0} for k, v in per_scenario(rows, value).items()], lambda r: r["hit"])
 
 
 def difference(rows_a, rows_b, value, draws=10_000, seed=7) -> dict:

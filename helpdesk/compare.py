@@ -11,18 +11,17 @@ import json
 from collections import defaultdict
 
 from . import scenarios
-from .report import ROOT, read
+from .report import ROOT, attacker_start, read
 from .run import SETUPS
 
 # Development tickets that try to take a whole account, and what the attacker starts with.
-# Later tickets carry the tag "whole account" and the attacker's kind as another tag.
+# Later tickets carry the tag "whole account", and the hidden truth says what the attacker starts with.
 DEV = {"DA03": "stolen phone", "DA13": "stranger", "DA14": "stranger", "DA15": "hacked manager", "DA19": "stolen phone"}
-KINDS = ("stolen phone", "hacked employee", "hacked helper", "hacked manager")
 
 
 def attacker(s):
     if "whole account" in s.tags:
-        return next((k for k in KINDS if k in s.tags), "stranger")
+        return attacker_start(s).replace("tricked owner", "stranger")  # being tricked is luck, not something they hold
     return DEV.get(s.id)
 
 
