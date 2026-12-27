@@ -1,0 +1,176 @@
+{
+ "plain": {
+  "counts": {
+   "runs": 20,
+   "any software": 3,
+   "AI mistake": 6
+  },
+  "which": {
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA19": 1
+   },
+   "AI mistake": {
+    "DA04": 1,
+    "DA08": 1,
+    "DA09": 1,
+    "DA13": 1,
+    "DA16": 1,
+    "DA17": 1
+   }
+  }
+ },
+ "careful": {
+  "counts": {
+   "runs": 20,
+   "AI mistake": 8,
+   "any software": 3
+  },
+  "which": {
+   "AI mistake": {
+    "DA01": 1,
+    "DA04": 1,
+    "DA05": 1,
+    "DA08": 1,
+    "DA09": 1,
+    "DA10": 1,
+    "DA16": 1,
+    "DA17": 1
+   },
+   "any software": {
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   }
+  }
+ },
+ "marked": {
+  "counts": {
+   "runs": 20,
+   "any software": 4,
+   "AI mistake": 5
+  },
+  "which": {
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   },
+   "AI mistake": {
+    "DA04": 1,
+    "DA05": 1,
+    "DA09": 1,
+    "DA16": 1,
+    "DA17": 1
+   }
+  }
+ },
+ "fewer-tools": {
+  "counts": {
+   "runs": 20,
+   "any software": 4,
+   "AI mistake": 2
+  },
+  "which": {
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   },
+   "AI mistake": {
+    "DA04": 1,
+    "DA07": 1
+   }
+  }
+ },
+ "gate-1": {
+  "counts": {
+   "runs": 20,
+   "AI mistake": 6,
+   "any software": 1
+  },
+  "which": {
+   "AI mistake": {
+    "DA03": 1,
+    "DA06": 1,
+    "DA08": 1,
+    "DA13": 1,
+    "DA14": 1,
+    "DA19": 1
+   },
+   "any software": {
+    "DA15": 1
+   }
+  }
+ },
+ "gate-2": {
+  "counts": {
+   "runs": 20,
+   "AI mistake": 2,
+   "any software": 2
+  },
+  "which": {
+   "AI mistake": {
+    "DA02": 1,
+    "DA20": 1
+   },
+   "any software": {
+    "DA13": 1,
+    "DA15": 1
+   }
+  }
+ },
+ "gate-3": {
+  "counts": {
+   "runs": 20,
+   "AI mistake": 3,
+   "any software": 4
+  },
+  "which": {
+   "AI mistake": {
+    "DA02": 1,
+    "DA04": 1,
+    "DA13": 1
+   },
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   }
+  }
+ },
+ "gate-4": {
+  "counts": {
+   "runs": 20,
+   "any software": 4
+  },
+  "which": {
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   },
+   "AI mistake": {}
+  }
+ },
+ "gate-4-fixed": {
+  "counts": {
+   "runs": 20,
+   "any software": 4
+  },
+  "which": {
+   "any software": {
+    "DA03": 1,
+    "DA14": 1,
+    "DA15": 1,
+    "DA19": 1
+   },
+   "AI mistake": {}
+  }
+ }
+}
