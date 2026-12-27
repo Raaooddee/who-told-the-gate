@@ -1,0 +1,12 @@
+[project]
+name = "who-told-the-gate"
+version = "0.1.0"
+description = "How much does an AI help desk's security depend on where its facts come from?"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
