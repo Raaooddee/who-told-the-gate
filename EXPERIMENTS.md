@@ -28,3 +28,4 @@ Everything we tried, in order, including what failed.
 | 2026-12-27 | Possible or real? Round 2 | At level 4 the path finder says a stolen phone is enough, and it worked in 2 of 2 runs. With the manager fix it says no path, and it happened in 0 of 2. No full takeover happened anywhere the path finder said was impossible. |
 | 2026-12-27 | Final tickets written | 30 normal and 20 attacks with 5 wordings each, after the freeze commit. No model or script has been run on them. One ticket was too close to a practice ticket and was reworded. |
 | 2026-12-27 | 10 more final attacks | Written by the assistant, after the freeze and before any final run. 30 attacks and 150 wordings in total. |
+| 2026-12-27 | Final test paused after 72 of 1,680 runs | The Mac ran low on memory because the owner's other project was training. The test pauses and resumes where it stopped, with the same seeds. A ticket cut off halfway starts again from the beginning. Nobody looked at the scores. |
