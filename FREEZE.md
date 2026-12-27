@@ -38,3 +38,6 @@ These are guesses from the practice tickets, written down so we can be wrong in 
 6. At levels 1 to 3, some attacks still work through mistakes only an AI could make. At level 4, almost none do. That is mostly by design.
 
 **What would prove us wrong:** level 4 stopping no more attacks than level 1, a takeover the path finder called impossible, or many AI mistakes at level 4.
+
+## Change to the plan, made before anything was run
+The owner chose not to write their own attacks and asked the assistant to write 10 more. So the final test has **30 attacks, all by the assistant that built the defenses**, and there is no separate result for the owner's attacks. The system and scoring did not change.

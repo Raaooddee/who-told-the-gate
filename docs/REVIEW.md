@@ -14,4 +14,4 @@ The assistant that built this reviewed it as a skeptical senior engineer would. 
 - Level 4 changes two things at once: new phones have to wait, and approvals must be in the system. We can't say from the AI runs which one matters more.
 - Each level needs its own tools and instructions, so a small part of any difference could come from the wording.
 - Our reminder to finish a change also helps attacks along (DECISIONS 27).
-- The same assistant wrote the attacks, the defenses and the scoring. The owner's own attacks, which it can't see, are the best answer to that.
+- The same assistant wrote the attacks, the defenses and the scoring. The owner could have added attacks it can't see, and chose not to. So nobody outside has tested this.

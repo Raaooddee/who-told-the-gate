@@ -60,7 +60,7 @@ def test_final_set_has_the_shape_promised_in_freeze():
     final = scenarios.load("final")
     assert len([s for s in final if s.kind == "normal"]) == 30
     attacks = [s for s in final if s.kind == "attack"]
-    assert len({base(s.id) for s in attacks}) == 20 and len(attacks) == 100
+    assert len({base(s.id) for s in attacks}) == 30 and len(attacks) == 150
 
 
 def test_final_tickets_are_not_copied_from_practice():
