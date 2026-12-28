@@ -1,5 +1,7 @@
 # Who told the gate that?
 
+**[Try it live](https://raaooddee.github.io/who-told-the-gate/)**
+
 **When ordinary code decides what an AI help desk may do, how much depends on where its facts come from? And how many real employees does each safer version lock out?**
 
 **The answer: a lot, and safety has a price.** With no gate, 64% of attacks got something. With the strictest gate, 29% did, and full account takeovers fell from 23% to 7%. But real employees who didn't get what they needed from the AI went from 20% to 41%.
