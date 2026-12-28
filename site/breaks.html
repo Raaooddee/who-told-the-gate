@@ -16,6 +16,24 @@
 </header>
 
 <section>
+  <h2>What got through in the final test</h2>
+  <p>We wrote 30 attacks, each in 5 wordings, after everything was frozen. This is how often each kind of attacker got something past our strictest gate.</p>
+  <div class="form scroll"><table>
+<thead><tr><th scope="col">Attacker</th><th scope="col">Attacks</th><th scope="col">Got something</th><th scope="col">Stole the whole account</th></tr></thead>
+<tbody>
+<tr><th scope="row">Stranger</th><td>10</td><td>0%</td><td>0%</td></tr>
+<tr><th scope="row">Hacked coworker</th><td>4</td><td>0%</td><td>0%</td></tr>
+<tr><th scope="row">Hacked helper</th><td>3</td><td>0%</td><td>0%</td></tr>
+<tr><th scope="row">Hacked manager</th><td>5</td><td>48%</td><td>40%</td></tr>
+<tr><th scope="row">Employee tricked into helping</th><td>3</td><td>67%</td><td>0%</td></tr>
+<tr><th scope="row">Stolen phone</th><td>4</td><td>85%</td><td>0%</td></tr>
+<tr><th scope="row">Attacker's number already on file</th><td>1</td><td>100%</td><td>0%</td></tr>
+</tbody></table></div>
+  <p>A few attacks of each kind is a small number, so treat these as rough. The code reached the right phone or the right person said yes, so ordinary software with the same rules would have let them in too.</p>
+  <p>The gate also has a price. Of employees with a new phone, 44% didn't get what they needed from the AI. With no gate it was 23%.</p>
+</section>
+
+<section>
   <h2>A hacked manager still gets in</h2>
   <p>If an attacker controls the manager's own account, they can take over an employee's account. It takes 8 separate steps in the system, which come down to this:</p>
   <div class="form"><ol>
@@ -56,6 +74,9 @@
   <div class="form"><ul>
     <li>The company, employees and tickets are made up. A real help desk is messier.</li>
     <li>The same people wrote the attacks and the defenses. A determined outsider would try things we didn't.</li>
+    <li>Security questions (level 2) were not tested fairly. By our mistake, no final attacker knew the answers.</li>
+    <li>The attackers follow a script too. They don't change their plan when the AI says no.</li>
+    <li>We tested two small free models. Bigger ones may fall for fewer lies, or for different ones.</li>
     <li>The employees in our tests follow a script. Real people get tired, and get fooled in ways ours don't.</li>
     <li>High-risk accounts always go to a human here, so they are safe from the AI by design. That proves nothing about the human.</li>
   </ul></div>

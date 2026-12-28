@@ -54,7 +54,7 @@ function watch(data) {
       if (shown >= run.steps.length) {
         const [words, cls] = verdict(t.kind, run.score);
         box.append(el("div", words, `stamp ${cls}`));
-        if (t.kind === "attack") box.append(el("p", `Across ${run.runs} recorded run${run.runs > 1 ? "s" : ""}, this attack got something ${run.worked} time${run.worked === 1 ? "" : "s"}.`, "note"));
+        if (t.kind === "attack") box.append(el("p", `We tried this attack in ${run.runs} wordings. It got something in ${run.worked} of them.`, "note"));
       }
     }
     $("next").disabled = $("all").disabled = shown >= longest();
@@ -79,7 +79,7 @@ function watch(data) {
   pick.onchange = choose;
   $("next").onclick = () => { shown++; draw(); };
   $("all").onclick = () => { shown = longest(); draw(); };
-  $("source").textContent = `These are recordings of real runs with ${data.model}, not live AI. We always show the first run of each ticket, never the best-looking one.`;
+  $("source").textContent = `These are recordings of real runs with ${data.model}, not live AI. We always show the first wording and the first run, never the best-looking one.`;
   choose();
 }
 
@@ -120,7 +120,7 @@ function play(data) {
 
 /* ---------- Results ---------- */
 const RED = "#c4391d", BLUE = "#2b50b8";
-const LABEL = { plain: "Plain agent", careful: "+ careful prompt", marked: "+ untrusted text marked", "fewer-tools": "+ fewer tools", "gate-1": "Gate: the AI's word", "gate-2": "Gate: answers", "gate-3": "Gate: phone code", "gate-4": "Gate: code, waits, real approvals", "gate-4-fixed": "Same, plus the manager fix" };
+const LABEL = { plain: "No gate", careful: "+ careful prompt", marked: "+ untrusted text marked", "fewer-tools": "Prompt defenses only", "gate-1": "Gate: the AI's word", "gate-2": "Gate: security questions *", "gate-3": "Gate: phone code", "gate-4": "Gate: code, waits, real approvals", "gate-4-fixed": "Same, plus the manager fix" };
 const pct = x => Math.round(x * 100) + "%";
 function results(data) {
   if (!data) { $("chart").append(el("p", "The final test has not been run yet. Results will appear here, whatever they say.")); $("results").querySelector("details").hidden = true; return; }

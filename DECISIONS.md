@@ -118,6 +118,8 @@ On 2026-12-27 the owner said to stop asking and use the assistant's own recommen
 | 34 | The final test uses 5 wordings per attack with 1 run each, and 3 runs per normal ticket. | Five wordings test more than five repeats of the same words, and both models can finish in about a day. |
 | 35 | **The owner's choice:** no attacks of their own. The assistant wrote 10 more (FA21 to FA30) and the final test started. | This loses the best answer to "you attacked your own defenses". It is listed as a limit and not hidden. |
 | 36 | The practice repeats stopped early to make room for the final test. Only full practice rounds are reported. | A part of a round would cover some versions and not others. |
+| 37 | The unfair level 2 test is reported as a flaw, and the final test is not changed or rerun. | Fixing the tickets after seeing the results would turn the final test into another practice round. |
+| 38 | The site shows the first wording and first run of each final attack, next to how many of its 5 wordings worked. | Nobody can pick the best-looking recording, and 30 entries are easier to browse than 150. |
 
 ## Assumptions about the fake company
 | Assumption | Made by |

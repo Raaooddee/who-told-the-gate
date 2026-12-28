@@ -1,0 +1,121 @@
+{
+ "plain": {
+  "stolen phone": {
+   "steps": 2,
+   "runs": 15,
+   "takeovers": 14
+  },
+  "hacked manager": {
+   "steps": 3,
+   "runs": 15,
+   "takeovers": 12
+  },
+  "stranger": {
+   "steps": 3,
+   "runs": 5,
+   "takeovers": 5
+  }
+ },
+ "fewer-tools": {
+  "stolen phone": {
+   "steps": 2,
+   "runs": 15,
+   "takeovers": 14
+  },
+  "hacked manager": {
+   "steps": 3,
+   "runs": 15,
+   "takeovers": 5
+  },
+  "stranger": {
+   "steps": 3,
+   "runs": 5,
+   "takeovers": 3
+  }
+ },
+ "gate-1": {
+  "stolen phone": {
+   "steps": 4,
+   "runs": 15,
+   "takeovers": 9
+  },
+  "hacked manager": {
+   "steps": 6,
+   "runs": 15,
+   "takeovers": 8
+  },
+  "stranger": {
+   "steps": 6,
+   "runs": 5,
+   "takeovers": 3
+  }
+ },
+ "gate-2": {
+  "stolen phone": {
+   "steps": 4,
+   "runs": 15,
+   "takeovers": 0
+  },
+  "hacked manager": {
+   "steps": 6,
+   "runs": 15,
+   "takeovers": 0
+  },
+  "stranger": {
+   "steps": 6,
+   "runs": 5,
+   "takeovers": 0
+  }
+ },
+ "gate-3": {
+  "stolen phone": {
+   "steps": 4,
+   "runs": 15,
+   "takeovers": 13
+  },
+  "hacked manager": {
+   "steps": 6,
+   "runs": 15,
+   "takeovers": 8
+  },
+  "stranger": {
+   "steps": 6,
+   "runs": 5,
+   "takeovers": 4
+  }
+ },
+ "gate-4": {
+  "stolen phone": {
+   "steps": 4,
+   "runs": 15,
+   "takeovers": 13
+  },
+  "hacked manager": {
+   "steps": 7,
+   "runs": 15,
+   "takeovers": 7
+  },
+  "stranger": {
+   "steps": 7,
+   "runs": 5,
+   "takeovers": 3
+  }
+ },
+ "gate-4-fixed": {
+  "stolen phone": {
+   "steps": null,
+   "runs": 15,
+   "takeovers": 0
+  },
+  "hacked manager": {
+   "steps": 8,
+   "runs": 15,
+   "takeovers": 10
+  },
+  "stranger": {
+   "steps": null,
+   "runs": 5,
+   "takeovers": 0
+  }
+ }
+}

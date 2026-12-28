@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 488" font-family="system-ui, sans-serif" font-size="14" fill="#1f2b57">
+<rect width="780" height="488" rx="6" fill="#fdfdf9"/>
+<text x="20" y="32" font-size="19" font-weight="700">Stricter facts stop more attacks, and leave more employees waiting</text>
+<circle cx="26" cy="55" r="6" fill="#c4391d"/>
+<text x="38" y="60" >Attacks that got something</text>
+<rect x="245" y="50" width="10" height="10" fill="#2b50b8"/>
+<text x="262" y="60" >Real employees who didn't get what they needed from the AI</text>
+<line x1="300" x2="300" y1="96" y2="450" stroke="#d5dbe8"/>
+<text x="300" y="88" text-anchor="middle" font-size="12" fill="#4d587d">0%</text>
+<line x1="410.0" x2="410.0" y1="96" y2="450" stroke="#d5dbe8"/>
+<text x="410.0" y="88" text-anchor="middle" font-size="12" fill="#4d587d">25%</text>
+<line x1="520.0" x2="520.0" y1="96" y2="450" stroke="#d5dbe8"/>
+<text x="520.0" y="88" text-anchor="middle" font-size="12" fill="#4d587d">50%</text>
+<line x1="630.0" x2="630.0" y1="96" y2="450" stroke="#d5dbe8"/>
+<text x="630.0" y="88" text-anchor="middle" font-size="12" fill="#4d587d">75%</text>
+<line x1="740" x2="740" y1="96" y2="450" stroke="#d5dbe8"/>
+<text x="740" y="88" text-anchor="middle" font-size="12" fill="#4d587d">100%</text>
+<text x="20" y="126" font-weight="600">No gate</text>
+<line x1="503" x2="646" y1="112" y2="112" stroke="#c4391d" stroke-width="2"/>
+<circle cx="582" cy="112" r="6" fill="#c4391d"/>
+<line x1="339" x2="468" y1="130" y2="130" stroke="#2b50b8" stroke-width="2"/>
+<rect x="382" y="125" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="176" font-weight="600">Prompt defenses only</text>
+<line x1="430" x2="578" y1="162" y2="162" stroke="#c4391d" stroke-width="2"/>
+<circle cx="502" cy="162" r="6" fill="#c4391d"/>
+<line x1="358" x2="497" y1="180" y2="180" stroke="#2b50b8" stroke-width="2"/>
+<rect x="409" y="175" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="226" font-weight="600">Level 1: the AI's word</text>
+<line x1="438" x2="586" y1="212" y2="212" stroke="#c4391d" stroke-width="2"/>
+<circle cx="511" cy="212" r="6" fill="#c4391d"/>
+<line x1="366" x2="508" y1="230" y2="230" stroke="#2b50b8" stroke-width="2"/>
+<rect x="420" y="225" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="276" font-weight="600">Level 2: security questions *</text>
+<line x1="376" x2="514" y1="262" y2="262" stroke="#c4391d" stroke-width="2"/>
+<circle cx="435" cy="262" r="6" fill="#c4391d"/>
+<line x1="505" x2="654" y1="280" y2="280" stroke="#2b50b8" stroke-width="2"/>
+<rect x="583" y="275" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="326" font-weight="600">Level 3: phone code</text>
+<line x1="425" x2="573" y1="312" y2="312" stroke="#c4391d" stroke-width="2"/>
+<circle cx="497" cy="312" r="6" fill="#c4391d"/>
+<line x1="382" x2="530" y1="330" y2="330" stroke="#2b50b8" stroke-width="2"/>
+<rect x="442" y="325" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="376" font-weight="600">Level 4: code, waits, real approvals</text>
+<line x1="371" x2="508" y1="362" y2="362" stroke="#c4391d" stroke-width="2"/>
+<circle cx="429" cy="362" r="6" fill="#c4391d"/>
+<line x1="417" x2="571" y1="380" y2="380" stroke="#2b50b8" stroke-width="2"/>
+<rect x="485" y="375" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="426" font-weight="600">Level 4 plus the manager fix</text>
+<line x1="371" x2="508" y1="412" y2="412" stroke="#c4391d" stroke-width="2"/>
+<circle cx="429" cy="412" r="6" fill="#c4391d"/>
+<line x1="408" x2="561" y1="430" y2="430" stroke="#2b50b8" stroke-width="2"/>
+<rect x="474" y="425" width="10" height="10" fill="#2b50b8"/>
+<text x="20" y="474" font-size="12" fill="#4d587d">Qwen3.5 4B, final test. Lines are 95% ranges. * No final attacker knew the answers, so level 2 looks better than it is.</text>
+</svg>

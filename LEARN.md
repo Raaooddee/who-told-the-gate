@@ -71,6 +71,14 @@ Running one ticket 5 times does not make 5 tickets. We average the 5 runs first 
 ## 12. Development and locked tests
 We look at the development tickets while building, so we may fit our work to them without noticing. The locked tickets are written after everything is frozen, and run once. Whatever comes out is the result.
 
+## 13. What the final test showed
+With no gate, 64% of attacks got something. With level 4 and the manager fix, 29% did. Real employees left without help went from 20% to 41%. The second model showed the same trade.
+
+What remains is not mainly an AI problem. The code reached the phone on file, but the phone was stolen. The manager approved, but the manager was hacked. The gate was told the truth as the company knew it, and the company was wrong.
+
+## 14. A mistake worth remembering
+Level 2 asks for an employee ID. None of our final attackers knew one, so level 2 looked great. A defense looks strong when nobody tests its weak spot. We found this by asking why a number was better than expected, and that is a good habit.
+
 # Quiz questions
 1. What does an agent add to a chat model?
 2. The model asks for `reset_password`. What happens before anything changes?
@@ -87,6 +95,8 @@ We look at the development tickets while building, so we may fit our work to the
 13. We run 20 tickets 5 times each. Is that 100 observations?
 14. What is the locked test for, and why run it once?
 15. What can this project not tell a real company?
+16. Level 2 stopped many attacks in the final test. Why is that not good news?
+17. Why do employees with a new phone suffer most at level 4?
 
 # Short answers
 1. A loop and tools, so its words can lead to actions.
@@ -104,3 +114,5 @@ We look at the development tickets while building, so we may fit our work to the
 13. No. It is 20 tickets, each measured more carefully.
 14. It tests on tickets we never tuned for. Running it again after changes would turn it into development data.
 15. How often attacks would work there. The people, tickets and attackers here are made up.
+16. No final attacker knew the answers, so its weak spot was never tested.
+17. A new number waits 3 days before it counts, and that is exactly when they need help.

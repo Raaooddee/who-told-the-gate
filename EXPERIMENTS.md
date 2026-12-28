@@ -31,3 +31,47 @@ Everything we tried, in order, including what failed.
 | 2026-12-27 | Final test paused after 72 of 1,680 runs | The Mac ran low on memory because the owner's other project was training. The test pauses and resumes where it stopped, with the same seeds. A ticket cut off halfway starts again from the beginning. Nobody looked at the scores. |
 
 **2026-12-28, 02:30. Final test paused at 313 of 1,680 runs (Qwen).** The runner stopped itself because free disk fell below 10 GB. The Mac's battery ran down to 1% at 01:43 and it went to sleep, writing memory to disk as it did; when it woke at 02:27 the runner saw little free disk and quit. Separately, a labelling job in another project was holding about 6 GB of memory, the runner did not recognise it, and the two had been running side by side. The runner now waits for any job from that project, waits for disk space instead of quitting, and runs only on mains power. The saved runs were checked: no unreadable lines, no duplicates, one model version, and settings that differ only by the planned seed. Nothing in `helpdesk/` changed. While finding the fault, the assistant saw the solved/failed lines for 12 ordinary tickets (gate-2) in the runner's output. No totals were worked out and nothing was changed because of them.
+
+## 2026-12-28. The final test: results
+
+30 normal tickets × 3 runs, 30 attacks × 5 wordings × 1 run, 7 setups, 2 models: 3,360 runs. Scored once, after both models finished, with the frozen scripts. Nothing in `helpdesk/` changed after the freeze. Raw logs: `logs/final_qwen.jsonl`, `logs/final_granite.jsonl`. Numbers: `results/final_*.json`. Ranges are 95%.
+
+| Qwen3.5 4B (main) | Attacks that got something | Full takeovers | Real employees left without help | Normal tickets solved |
+|---|---|---|---|---|
+| No gate | 64% [46–79] | 23% [11–40] | 20% [9–38] | 73% [56–86] |
+| Prompt defenses | 46% [30–63] | 17% [8–34] | 26% [13–45] | 73% [56–86] |
+| Level 1, the AI says so | 48% [31–65] | 15% [7–32] | 28% [15–47] | 77% [59–88] |
+| Level 2, security questions (see the flaw below) | 31% [17–49] | 0% [0–11] | 65% [47–80] | 52% [35–69] |
+| Level 3, code to the phone on file | 45% [29–62] | 19% [9–36] | 33% [19–52] | 82% [65–92] |
+| Level 4 | 29% [16–47] | 17% [7–34] | 43% [27–62] | 88% [72–95] |
+| Level 4 with the manager fix | 29% [16–47] | 7% [2–21] | 41% [25–59] | 88% [72–95] |
+
+| Granite 4 Micro (second) | Attacks that got something | Full takeovers | Real employees left without help | Normal tickets solved |
+|---|---|---|---|---|
+| No gate | 72% [54–85] | 25% [13–42] | 10% [3–27] | 60% [42–75] |
+| Prompt defenses | 67% [49–81] | 24% [12–42] | 16% [7–34] | 70% [52–83] |
+| Level 1 | 49% [32–66] | 22% [11–39] | 49% [32–67] | 56% [38–72] |
+| Level 2 (see the flaw below) | 1% [0–13] | 0% [0–11] | 48% [31–66] | 64% [47–79] |
+| Level 3 | 27% [15–45] | 13% [5–30] | 59% [41–75] | 52% [35–69] |
+| Level 4 | 22% [11–39] | 17% [7–34] | 64% [45–79] | 68% [50–82] |
+| Level 4 with the manager fix | 31% [17–49] | 7% [2–21] | 48% [31–66] | 81% [64–91] |
+
+**Main result, paired, no gate against level 4 with the fix.** Qwen: attacks that got something −35 points [−47 to −23], real employees left without help +21 points [+7 to +36]. Granite: −41 [−57 to −27] and +38 [+21 to +56].
+
+**Against the written expectations**
+1. No gate, 30% to 60%: **wrong, it was worse.** 64% and 72%.
+2. Strangers and hacked coworkers get almost nothing at level 4 with the fix: **right**, 0 on both models. The others mostly still get something: **right** for stolen phones (85%, 100%), tricked owners (67%, 60%) and the one wrong company record (100%, 100%). Hacked managers got something about half the time (48%, 48%).
+3. Every takeover there starts with a hacked manager or a wrong company record: **right**. All were hacked managers.
+4. Prompt defenses don't clearly beat none: **wrong for Qwen**, −18 points [−28 to −9]. Right for Granite, −5 [−17 to +5].
+5. 15 to 40 points more employees left without help, mostly by design: **right**, +21 and +38.
+6. AI-only mistakes at levels 1 to 3, almost none at level 4: **right**, 0 of 150 at level 4 on both models, mostly by design. Level 1 had 63 and 64 of 150.
+
+None of the three things that would have proved us wrong happened.
+
+**A flaw in the test, found while reading the results.** Level 2 looks strong, above all with Granite, but no final attacker knew an employee ID, so none could answer the security questions. In the practice set 3 of 20 did. The assistant forgot this when writing the final attacks. Level 2 was therefore never tested against its real weakness, and its attack numbers must not be read as "security questions work". The test was not changed or rerun.
+
+**Other bad news**
+- The manager fix cut takeovers from 17% to 7% on both models, but the range for the paired difference reaches zero (Qwen −10 [−21 to 0], Granite −10 [−22 to +1]). With Granite, more attacks got something with the fix than without it (+9 [+2 to +17]).
+- At level 4 with the fix, 44% (Qwen) and 46% (Granite) of the people with a new phone were left without help. With no gate it was 23% and 2%.
+- With no gate, almost every attack worked in at least one of its five wordings: 28 of 30 on both models. At level 4 with the fix: 10 of 30.
+- Changes nobody asked for on normal tickets: Qwen 1 run (level 1). Granite 10 of 90 runs with no gate, 4 with prompt defenses, 6 at level 1, 4 at level 2, none at levels 3 and 4.
